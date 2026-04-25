@@ -37,10 +37,7 @@ export default function App() {
 
   return (
     <div className={css.app}>
-      <CafeInfo
-        title="Sip Happens Café"
-        description="Please rate our service by selecting one of the options below."
-      />
+      <CafeInfo />
 
       <VoteOptions
         onVote={handleVote}
